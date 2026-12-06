@@ -2,8 +2,8 @@
   "lang": "ja",
   "dir": "ltr",
   "meta": {
-    "title": "無検閲 NSFW AI ナビ：成人向け画像・動画ツール 54 選（18+）",
-    "description": "18歳以上限定。NSFW 表現に対応した無検閲 AI 画像・動画モデル、モデルハブ、オンライン生成サイト、ローカルアプリ 54 選。無料枠も明記。"
+    "title": "無検閲 NSFW AI：成人向け AI ツール 64 選（18+）",
+    "description": "成人限定。無検閲の画像・動画・言語モデル、ハブ、Web生成、ローカルアプリを64件掲載。"
   },
   "gate": {
     "heading": "このサイトには成人向けコンテンツが含まれます。18歳以上ですか？",
@@ -56,17 +56,17 @@
     "h1Highlight": "無検閲",
     "h1Mid": " AI ",
     "h1Muted": "成人向け画像・動画ツール",
-    "lede": "成人が NSFW アートを制作できるモデル、ハブ、Web 生成サイト、ローカルアプリ 54 選。各ツールの特徴と無料利用の可否を整理しました。",
-    "btnAll": "全 54 ツールを見る",
+    "lede": "成人向け NSFW 制作に使えるモデル、ハブ、Web生成、ローカルアプリを64件掲載。無検閲 Qwen4 GGUF 10種を追加しました。",
+    "btnAll": "64件をすべて見る",
     "btnFree": "無料のみ表示",
-    "note": "リンク確認日：2026年11月25日"
+    "note": "リンク・DL数確認：2026年12月6日"
   },
   "built": {
     "label": "定番エコシステム・各種ツールに対応"
   },
   "band": {
-    "b1": "54 ツール。",
-    "span": "36 種が無料。",
+    "b1": "64 ツール。",
+    "span": "46 が無料。",
     "b2": "26 種が動画対応。",
     "cta": "一覧を見る",
     "stats": [
@@ -552,8 +552,8 @@
   },
   "list": {
     "title": "ツール一覧",
-    "desc": "すべてのリンクは 2026年11月25日 に開通確認済みです。ローカルモデルは永久無料、オンラインサイトは規約が変わる場合があるため利用規約をご確認ください。",
-    "searchPlaceholder": "54 ツールを検索（日本語・英語対応）",
+    "desc": "全リンクは2026年12月6日に確認済み。Qwen4の数値は直近30日間のダウンロード数で、随時変動します。",
+    "searchPlaceholder": "64 ツールを検索（日本語・英語対応）",
     "searchAria": "ツールを検索",
     "filterAria": "カテゴリ絞り込み",
     "filters": {
@@ -853,6 +853,56 @@
         "name": "GLM 5.3 Uncensored",
         "best": "拒否応答を除去した 146B パラメータの GLM 5.3。ExLlamaV3 用 EXL3 3.0bpw 量子化版、VRAM 約 64 GB 必要。",
         "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 無検閲llm テキスト ローカル 無料"
+      },
+      {
+        "name": "Qwen4 Uncensored · OpenUncensored",
+        "best": "直近30日間で131万DL。公式系GGUFレシピ、Q4_K_Mは36 GB、VisionとMTP対応。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text openuncensored 1.31m vision mtp"
+      },
+      {
+        "name": "Qwen4 Heretic · synthetic0x",
+        "best": "直近30日間で65.3万DL。豊富な量子化と任意のV2 LoRA。",
+        "q": "qwen4 35b a3b heretic gguf llm local free text synthetic0x 653k v2 lora"
+      },
+      {
+        "name": "Qwen4 Uncensored · AtomicChat",
+        "best": "直近30日間で47.3万DL。IQ2〜Q8を提供し、16 GB GPUではIQ2とCPU + GPUのハイブリッド推論を試せます。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text atomicchat 473k iq2 q8 hybrid"
+      },
+      {
+        "name": "Qwen4 Abliterated · orcarouter",
+        "best": "直近30日間で約19万DL。Mix-33Gは24 GB VRAM対応、ファイル取得に同意が必要。",
+        "q": "qwen4 35b a3b abliterated gguf llm local free text orcarouter 190k mix-33g 24gb"
+      },
+      {
+        "name": "Qwen4 Uncensored · bartowski",
+        "best": "直近30日間で17.6万DL。量子化が豊富で、Q4_K_Mが標準推奨。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text bartowski 176k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Abliterated UD · SC117",
+        "best": "直近30日間で17.4万DL。Unsloth Dynamic量子化、UD-IQ2_XSは16 GB VRAM向け。",
+        "q": "qwen4 35b a3b abliterated ud gguf llm local free text sc117 174k unsloth iq2"
+      },
+      {
+        "name": "Qwen4 Uncensored i1 · Abiray",
+        "best": "直近30日間で9.13万DL。IQ3_M〜Q6_Kのimatrix量子化、Vision projector付き。",
+        "q": "qwen4 35b a3b uncensored abliterated i1 gguf llm local free text abiray 91.3k imatrix"
+      },
+      {
+        "name": "Qwen4 Uncensored · kitaniai",
+        "best": "直近30日間で7.15万DL。約36.1 GBのテキスト専用Q4_K_M。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text kitaniai 71.5k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Uncensored · dealignai",
+        "best": "直近30日間で6.73万DL。Vision・動画・MTP・長文脈対応、コミュニティライセンス。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text dealignai 67.3k vision video mtp"
+      },
+      {
+        "name": "Qwen4 Uncensored · MouseWurX",
+        "best": "直近30日間で4.68万DL。Q3〜BF16、リポジトリはテキスト専用。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text mousewurx 46.8k q3 bf16"
       }
     ]
   },

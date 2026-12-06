@@ -2,8 +2,8 @@
   "lang": "fr",
   "dir": "ltr",
   "meta": {
-    "title": "IA NSFW sans censure : 54 outils image et vidéo (18+)",
-    "description": "Réservé aux adultes (18+). 54 modèles IA d'image et vidéo sans censure, plateformes, générateurs web et logiciels locaux autorisant le NSFW. Offres gratuites indiquées."
+    "title": "IA NSFW sans censure : 64 outils pour adultes (18+)",
+    "description": "Adultes uniquement. 64 modèles image, vidéo et langage, hubs, générateurs web et apps locales sans censure."
   },
   "gate": {
     "heading": "Ce site contient du contenu pour adultes. Avez-vous 18 ans ou plus ?",
@@ -56,17 +56,17 @@
     "h1Highlight": "Sans censure",
     "h1Mid": " IA ",
     "h1Muted": "pour images et vidéos adultes",
-    "lede": "54 modèles, hubs, générateurs web et logiciels locaux permettant aux adultes de créer de l'art NSFW. Ce que fait chaque outil et s'il est gratuit.",
-    "btnAll": "Voir les 54 outils",
+    "lede": "64 modèles, hubs, générateurs web et apps locales pour la création NSFW adulte, avec 10 versions GGUF Qwen4 sans censure ajoutées.",
+    "btnAll": "Voir les 64",
     "btnFree": "Gratuits uniquement",
-    "note": "Liens vérifiés le 25 nov. 2026"
+    "note": "Liens et téléchargements vérifiés le 6 déc. 2026"
   },
   "built": {
     "label": "Compatible avec les outils déjà utilisés par la communauté"
   },
   "band": {
-    "b1": "54 outils.",
-    "span": "36 gratuits.",
+    "b1": "64 outils.",
+    "span": "46 gratuits.",
     "b2": "26 font de la vidéo.",
     "cta": "Voir la liste",
     "stats": [
@@ -552,8 +552,8 @@
   },
   "list": {
     "title": "La liste complète",
-    "desc": "Chaque lien a été vérifié le 25 nov. 2026. Les modèles locaux restent gratuits à vie ; les sites en ligne changent parfois leurs règles, vérifiez leurs conditions.",
-    "searchPlaceholder": "Rechercher parmi 54 outils (FR / EN)",
+    "desc": "Tous les liens ont été vérifiés le 6 déc. 2026. Les chiffres Qwen4 couvrent les 30 derniers jours et peuvent varier.",
+    "searchPlaceholder": "Rechercher parmi 64 outils (FR / EN)",
     "searchAria": "Rechercher des outils",
     "filterAria": "Filtrer",
     "filters": {
@@ -853,6 +853,56 @@
         "name": "GLM 5.3 Uncensored",
         "best": "GLM 5.3 146B sans refus. Quantization EXL3 3.0bpw pour ExLlamaV3, nécessite environ 64 Go de VRAM.",
         "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free llm sans censure texte local gratuit"
+      },
+      {
+        "name": "Qwen4 Uncensored · OpenUncensored",
+        "best": "1,31 M de téléchargements sur 30 jours. Recette GGUF officielle, Q4_K_M de 36 Go, vision et MTP.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text openuncensored 1.31m vision mtp"
+      },
+      {
+        "name": "Qwen4 Heretic · synthetic0x",
+        "best": "653 k téléchargements sur 30 jours. Nombreuses quantifications et LoRA V2 optionnel.",
+        "q": "qwen4 35b a3b heretic gguf llm local free text synthetic0x 653k v2 lora"
+      },
+      {
+        "name": "Qwen4 Uncensored · AtomicChat",
+        "best": "473 k téléchargements sur 30 jours. IQ2 à Q8 ; avec 16 Go de VRAM, essayez IQ2 en inférence hybride CPU + GPU.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text atomicchat 473k iq2 q8 hybrid"
+      },
+      {
+        "name": "Qwen4 Abliterated · orcarouter",
+        "best": "Environ 190 k téléchargements sur 30 jours. Mix-33G tient dans 24 Go de VRAM, accès sous conditions.",
+        "q": "qwen4 35b a3b abliterated gguf llm local free text orcarouter 190k mix-33g 24gb"
+      },
+      {
+        "name": "Qwen4 Uncensored · bartowski",
+        "best": "176 k téléchargements sur 30 jours. Gamme complète, Q4_K_M recommandé par défaut.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text bartowski 176k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Abliterated UD · SC117",
+        "best": "174 k téléchargements sur 30 jours. Unsloth Dynamic, UD-IQ2_XS pour 16 Go de VRAM.",
+        "q": "qwen4 35b a3b abliterated ud gguf llm local free text sc117 174k unsloth iq2"
+      },
+      {
+        "name": "Qwen4 Uncensored i1 · Abiray",
+        "best": "91,3 k téléchargements sur 30 jours. Imatrix IQ3_M à Q6_K avec projecteur vision.",
+        "q": "qwen4 35b a3b uncensored abliterated i1 gguf llm local free text abiray 91.3k imatrix"
+      },
+      {
+        "name": "Qwen4 Uncensored · kitaniai",
+        "best": "71,5 k téléchargements sur 30 jours. Q4_K_M texte seul d’environ 36,1 Go.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text kitaniai 71.5k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Uncensored · dealignai",
+        "best": "67,3 k téléchargements sur 30 jours. Vision, vidéo, MTP et long contexte, licence communautaire.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text dealignai 67.3k vision video mtp"
+      },
+      {
+        "name": "Qwen4 Uncensored · MouseWurX",
+        "best": "46,8 k téléchargements sur 30 jours. GGUF Q3 à BF16, dépôt texte uniquement.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text mousewurx 46.8k q3 bf16"
       }
     ]
   },

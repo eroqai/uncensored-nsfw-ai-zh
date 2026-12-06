@@ -2,8 +2,8 @@
   "lang": "ko",
   "dir": "ltr",
   "meta": {
-    "title": "무검열 NSFW AI 가이드: 성인용 이미지·비디오 도구 54선 (18+)",
-    "description": "성인 전용(18+). NSFW 생성을 지원하는 무검열 AI 이미지·비디오 모델, 모델 허브, 웹 생성기 및 로컬 앱 54종을 정리했습니다. 무료 플랜 여부 표시."
+    "title": "무검열 NSFW AI: 성인용 AI 도구 64개 (18+)",
+    "description": "성인 전용. 무검열 이미지·비디오·언어 모델, 허브, 웹 생성기와 로컬 앱 64개를 소개합니다."
   },
   "gate": {
     "heading": "이 사이트에는 성인용 콘텐츠가 포함되어 있습니다. 만 18세 이상입니까?",
@@ -56,17 +56,17 @@
     "h1Highlight": "무검열",
     "h1Mid": " AI ",
     "h1Muted": "성인 이미지·비디오 도구",
-    "lede": "성인이 NSFW 작품을 제작할 수 있는 모델, 허브, 웹 생성기, 로컬 앱 54종. 각 도구의 특징과 무료 여부를 한눈에 정리했습니다.",
-    "btnAll": "54종 전체 보기",
+    "lede": "성인 NSFW 제작용 모델, 허브, 웹 생성기와 로컬 앱 64개를 소개하며 무검열 Qwen4 GGUF 10종을 새로 추가했습니다.",
+    "btnAll": "64개 모두 보기",
     "btnFree": "무료 도구만 보기",
-    "note": "링크 확인일: 2026년 11월 25일"
+    "note": "링크·다운로드 수 확인: 2026년 12월 6일"
   },
   "built": {
     "label": "이미 널리 쓰이는 핵심 생태계와 완벽 호환"
   },
   "band": {
-    "b1": "54개 도구.",
-    "span": "36개 무료.",
+    "b1": "도구 64개.",
+    "span": "46개 무료.",
     "b2": "26개 비디오 지원.",
     "cta": "목록 보기",
     "stats": [
@@ -552,8 +552,8 @@
   },
   "list": {
     "title": "전체 목록",
-    "desc": "모든 링크는 2026년 11월 25일에 접속 확인을 마쳤습니다. 로컬 모델은 영구 무료이며, 온라인 사이트는 정책이 바뀔 수 있으니 이용 약관을 확인하세요.",
-    "searchPlaceholder": "54개 도구 검색 (한국어 / English)",
+    "desc": "모든 링크는 2026년 12월 6일 확인했습니다. Qwen4 수치는 최근 30일 다운로드이며 변동될 수 있습니다.",
+    "searchPlaceholder": "64개 도구 검색 (한국어 / English)",
     "searchAria": "도구 검색",
     "filterAria": "필터",
     "filters": {
@@ -853,6 +853,56 @@
         "name": "GLM 5.3 Uncensored",
         "best": "거부 응답을 제거한 146B GLM 5.3. ExLlamaV3용 EXL3 3.0bpw 양자화 버전이며 약 64 GB VRAM 필요.",
         "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 무검열 llm 텍스트 로컬 무료"
+      },
+      {
+        "name": "Qwen4 Uncensored · OpenUncensored",
+        "best": "최근 30일 다운로드 131만. 공식형 GGUF 레시피, Q4_K_M 36 GB, 비전·MTP 지원.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text openuncensored 1.31m vision mtp"
+      },
+      {
+        "name": "Qwen4 Heretic · synthetic0x",
+        "best": "최근 30일 다운로드 65.3만. 다양한 양자화와 선택형 V2 LoRA.",
+        "q": "qwen4 35b a3b heretic gguf llm local free text synthetic0x 653k v2 lora"
+      },
+      {
+        "name": "Qwen4 Uncensored · AtomicChat",
+        "best": "최근 30일 다운로드 47.3만. IQ2~Q8을 제공하며 16 GB GPU에서는 IQ2와 CPU + GPU 혼합 추론을 시도할 수 있습니다.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text atomicchat 473k iq2 q8 hybrid"
+      },
+      {
+        "name": "Qwen4 Abliterated · orcarouter",
+        "best": "최근 30일 다운로드 약 19만. Mix-33G는 24 GB VRAM 지원, 파일 접근 동의 필요.",
+        "q": "qwen4 35b a3b abliterated gguf llm local free text orcarouter 190k mix-33g 24gb"
+      },
+      {
+        "name": "Qwen4 Uncensored · bartowski",
+        "best": "최근 30일 다운로드 17.6만. 전체 양자화 단계, Q4_K_M 일반 추천.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text bartowski 176k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Abliterated UD · SC117",
+        "best": "최근 30일 다운로드 17.4만. Unsloth Dynamic 양자화, UD-IQ2_XS는 16 GB VRAM용.",
+        "q": "qwen4 35b a3b abliterated ud gguf llm local free text sc117 174k unsloth iq2"
+      },
+      {
+        "name": "Qwen4 Uncensored i1 · Abiray",
+        "best": "최근 30일 다운로드 9.13만. IQ3_M~Q6_K imatrix 양자화와 비전 프로젝터.",
+        "q": "qwen4 35b a3b uncensored abliterated i1 gguf llm local free text abiray 91.3k imatrix"
+      },
+      {
+        "name": "Qwen4 Uncensored · kitaniai",
+        "best": "최근 30일 다운로드 7.15만. 약 36.1 GB 텍스트 전용 Q4_K_M.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text kitaniai 71.5k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Uncensored · dealignai",
+        "best": "최근 30일 다운로드 6.73만. 비전·비디오·MTP·긴 컨텍스트, 커뮤니티 라이선스.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text dealignai 67.3k vision video mtp"
+      },
+      {
+        "name": "Qwen4 Uncensored · MouseWurX",
+        "best": "최근 30일 다운로드 4.68만. Q3~BF16 GGUF, 텍스트 전용 저장소.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text mousewurx 46.8k q3 bf16"
       }
     ]
   },

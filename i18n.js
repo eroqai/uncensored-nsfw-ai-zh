@@ -257,7 +257,7 @@
     var emp = document.getElementById('empty');
     if (emp) emp.textContent = d.list.empty;
 
-    // 54 cards
+    // Tool cards
     var cards = document.querySelectorAll('article.card');
     d.list.cards.forEach(function (cd, idx) {
       var card = cards[idx];

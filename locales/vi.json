@@ -2,8 +2,8 @@
   "lang": "vi",
   "dir": "ltr",
   "meta": {
-    "title": "AI NSFW Không Kiểm Duyệt: 54 công cụ ảnh & video (18+)",
-    "description": "Chỉ dành cho người lớn (18+). Tổng hợp 54 mô hình AI ảnh và video không kiểm duyệt, kho mô hình, trình tạo web và ứng dụng chạy nội bộ hỗ trợ NSFW, có ghi rõ mức miễn phí."
+    "title": "AI NSFW không kiểm duyệt: 64 công cụ người lớn (18+)",
+    "description": "Chỉ dành cho người lớn. 64 mô hình ảnh, video, ngôn ngữ, kho mô hình, web tạo nội dung và app cài máy."
   },
   "gate": {
     "heading": "Trang này chứa nội dung người lớn. Bạn đã đủ 18 tuổi chưa?",
@@ -56,17 +56,17 @@
     "h1Highlight": "Không kiểm duyệt",
     "h1Mid": " AI ",
     "h1Muted": "cho ảnh & video người lớn",
-    "lede": "54 mô hình, kho chia sẻ, trình tạo trên web và phần mềm cài máy cho phép người lớn sáng tạo nghệ thuật NSFW. Ghi rõ tính năng và gói miễn phí.",
-    "btnAll": "Xem đủ 54 công cụ",
+    "lede": "64 mô hình, kho, web tạo nội dung và app cài máy cho sáng tạo NSFW người lớn, nay có thêm 10 bản Qwen4 GGUF mở.",
+    "btnAll": "Xem đủ 64 mục",
     "btnFree": "Chỉ xem bản miễn phí",
-    "note": "Kiểm tra lần cuối: 25/11/2026"
+    "note": "Kiểm tra liên kết và lượt tải: 06/12/2026"
   },
   "built": {
     "label": "Tương thích với các hệ sinh thái phổ biến nhất"
   },
   "band": {
-    "b1": "54 công cụ.",
-    "span": "36 miễn phí.",
+    "b1": "64 công cụ.",
+    "span": "46 miễn phí.",
     "b2": "26 tạo được video.",
     "cta": "Xem danh sách",
     "stats": [
@@ -552,8 +552,8 @@
   },
   "list": {
     "title": "Danh sách đầy đủ",
-    "desc": "Mọi liên kết đều được kiểm tra hoạt động ngày 25/11/2026. Mô hình chạy máy miễn phí vĩnh viễn; các web trực tuyến có thể đổi chính sách nên hãy xem điều khoản của họ.",
-    "searchPlaceholder": "Tìm trong 54 công cụ (Tiếng Việt / English)",
+    "desc": "Mọi liên kết được kiểm tra ngày 06/12/2026. Số liệu Qwen4 là lượt tải 30 ngày gần nhất và có thể thay đổi.",
+    "searchPlaceholder": "Tìm trong 64 công cụ (Tiếng Việt / English)",
     "searchAria": "Tìm kiếm công cụ",
     "filterAria": "Bộ lọc",
     "filters": {
@@ -853,6 +853,56 @@
         "name": "GLM 5.3 Uncensored",
         "best": "Mô hình 146B GLM 5.3 đã gỡ bỏ giới hạn từ chối. Bản lượng tử EXL3 3.0bpw cho ExLlamaV3, cần khoảng 64 GB VRAM.",
         "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free llm mở văn bản chạy máy miễn phí"
+      },
+      {
+        "name": "Qwen4 Uncensored · OpenUncensored",
+        "best": "1,31 triệu lượt tải trong 30 ngày. Công thức GGUF kiểu chính thức, Q4_K_M 36 GB, hỗ trợ thị giác và MTP.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text openuncensored 1.31m vision mtp"
+      },
+      {
+        "name": "Qwen4 Heretic · synthetic0x",
+        "best": "653 nghìn lượt tải trong 30 ngày. Nhiều mức lượng tử hóa và LoRA V2 tùy chọn.",
+        "q": "qwen4 35b a3b heretic gguf llm local free text synthetic0x 653k v2 lora"
+      },
+      {
+        "name": "Qwen4 Uncensored · AtomicChat",
+        "best": "473 nghìn lượt tải trong 30 ngày. Có bản IQ2 đến Q8; GPU 16 GB có thể thử IQ2 với suy luận lai CPU + GPU.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text atomicchat 473k iq2 q8 hybrid"
+      },
+      {
+        "name": "Qwen4 Abliterated · orcarouter",
+        "best": "Khoảng 190 nghìn lượt tải trong 30 ngày. Mix-33G chạy với VRAM 24 GB, cần chấp nhận điều kiện truy cập.",
+        "q": "qwen4 35b a3b abliterated gguf llm local free text orcarouter 190k mix-33g 24gb"
+      },
+      {
+        "name": "Qwen4 Uncensored · bartowski",
+        "best": "176 nghìn lượt tải trong 30 ngày. Đủ dải lượng tử hóa, Q4_K_M là lựa chọn phổ thông.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text bartowski 176k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Abliterated UD · SC117",
+        "best": "174 nghìn lượt tải trong 30 ngày. Unsloth Dynamic, UD-IQ2_XS hướng tới VRAM 16 GB.",
+        "q": "qwen4 35b a3b abliterated ud gguf llm local free text sc117 174k unsloth iq2"
+      },
+      {
+        "name": "Qwen4 Uncensored i1 · Abiray",
+        "best": "91,3 nghìn lượt tải trong 30 ngày. Imatrix từ IQ3_M đến Q6_K, kèm projector thị giác.",
+        "q": "qwen4 35b a3b uncensored abliterated i1 gguf llm local free text abiray 91.3k imatrix"
+      },
+      {
+        "name": "Qwen4 Uncensored · kitaniai",
+        "best": "71,5 nghìn lượt tải trong 30 ngày. Q4_K_M chỉ văn bản khoảng 36,1 GB.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text kitaniai 71.5k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Uncensored · dealignai",
+        "best": "67,3 nghìn lượt tải trong 30 ngày. Thị giác, video, MTP và ngữ cảnh dài, giấy phép cộng đồng.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text dealignai 67.3k vision video mtp"
+      },
+      {
+        "name": "Qwen4 Uncensored · MouseWurX",
+        "best": "46,8 nghìn lượt tải trong 30 ngày. GGUF từ Q3 đến BF16, kho chỉ văn bản.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text mousewurx 46.8k q3 bf16"
       }
     ]
   },

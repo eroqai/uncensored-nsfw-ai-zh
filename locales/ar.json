@@ -2,8 +2,8 @@
   "lang": "ar",
   "dir": "rtl",
   "meta": {
-    "title": "ذكاء اصطناعي NSFW غير خاضع للرقابة: 54 أداة صور وفيديو (+18)",
-    "description": "للبالغين فقط (+18). دليل يضم 54 نموذجًا ومنصة ومولد ويب وتطبيقًا محليًا للذكاء الاصطناعي لإنشاء الصور والفيديو دون رقابة مع توضيح الباقات المجانية."
+    "title": "ذكاء اصطناعي NSFW بلا رقابة: 64 أداة للبالغين (+18)",
+    "description": "للبالغين فقط. 64 نموذج صور وفيديو ولغة ومنصة ومولد ويب وتطبيق محلي بلا رقابة."
   },
   "gate": {
     "heading": "يحتوي هذا الموقع على محتوى للبالغين. هل عمرك 18 عامًا أو أكثر؟",
@@ -56,17 +56,17 @@
     "h1Highlight": "غير مقيد",
     "h1Mid": " ذكاء اصطناعي ",
     "h1Muted": "لصور وفيديو البالغين",
-    "lede": "54 نموذجًا ومنصة ومولدًا عبر الويب وتطبيقًا محليًا تتيح للبالغين إنشاء أعمال فنية NSFW، مع شرح وظيفة كل أداة وما إذا كانت مجانية.",
-    "btnAll": "عرض كل الـ 54 أداة",
+    "lede": "64 نموذجًا ومنصة ومولد ويب وتطبيقًا محليًا لإبداع البالغين، مع إضافة 10 إصدارات Qwen4 GGUF مفتوحة.",
+    "btnAll": "عرض الأدوات الـ64",
     "btnFree": "المجانية فقط",
-    "note": "آخر تحقق من الروابط: 25 نوفمبر 2026"
+    "note": "فُحصت الروابط والتنزيلات في 6 ديسمبر 2026"
   },
   "built": {
     "label": "يعمل مع الأدوات والمنظومات الأشهر لدى المستخدمين"
   },
   "band": {
-    "b1": "54 أداة.",
-    "span": "36 مجانية.",
+    "b1": "64 أداة.",
+    "span": "46 مجانية.",
     "b2": "26 تنشئ فيديو.",
     "cta": "تصفح القائمة",
     "stats": [
@@ -552,8 +552,8 @@
   },
   "list": {
     "title": "القائمة الكاملة",
-    "desc": "تم فتح وفحص جميع الروابط في 25 نوفمبر 2026. النماذج المحلية مجانية للأبد، أما المواقع الأونلاين فقد تغيّر قواعدها فاحرص على مراجعة شروطها.",
-    "searchPlaceholder": "ابحث في 54 أداة (عربي / English)",
+    "desc": "تم فحص الروابط في 6 ديسمبر 2026. أرقام Qwen4 لتنزيلات آخر 30 يومًا وقد تتغير.",
+    "searchPlaceholder": "ابحث في 64 أداة (عربي / English)",
     "searchAria": "البحث عن الأدوات",
     "filterAria": "التصفية",
     "filters": {
@@ -853,6 +853,56 @@
         "name": "GLM 5.3 Uncensored",
         "best": "نموذج GLM 5.3 بحجم 146B منزوع الرفض؛ نسخة EXL3 3.0bpw لمحمّل ExLlamaV3 وتحتاج نحو 64 GB VRAM.",
         "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free نموذج لغوي مفتوح نص محلي مجاني"
+      },
+      {
+        "name": "Qwen4 Uncensored · OpenUncensored",
+        "best": "1.31 مليون تنزيل خلال 30 يومًا. وصفة GGUF شبيهة بالرسمية، Q4_K_M بحجم 36 غب، مع الرؤية وMTP.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text openuncensored 1.31m vision mtp"
+      },
+      {
+        "name": "Qwen4 Heretic · synthetic0x",
+        "best": "653 ألف تنزيل خلال 30 يومًا. درجات تكميم كثيرة وLoRA V2 اختياري.",
+        "q": "qwen4 35b a3b heretic gguf llm local free text synthetic0x 653k v2 lora"
+      },
+      {
+        "name": "Qwen4 Uncensored · AtomicChat",
+        "best": "473 ألف تنزيل خلال 30 يومًا. من IQ2 إلى Q8؛ يمكن لبطاقة 16 غب تجربة IQ2 باستدلال هجين CPU + GPU.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text atomicchat 473k iq2 q8 hybrid"
+      },
+      {
+        "name": "Qwen4 Abliterated · orcarouter",
+        "best": "نحو 190 ألف تنزيل خلال 30 يومًا. Mix-33G يعمل على 24 غب VRAM ويتطلب قبول شروط الوصول.",
+        "q": "qwen4 35b a3b abliterated gguf llm local free text orcarouter 190k mix-33g 24gb"
+      },
+      {
+        "name": "Qwen4 Uncensored · bartowski",
+        "best": "176 ألف تنزيل خلال 30 يومًا. سلم تكميم كامل وQ4_K_M هو الخيار العام.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text bartowski 176k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Abliterated UD · SC117",
+        "best": "174 ألف تنزيل خلال 30 يومًا. تكميم Unsloth Dynamic وUD-IQ2_XS لبطاقات 16 غب.",
+        "q": "qwen4 35b a3b abliterated ud gguf llm local free text sc117 174k unsloth iq2"
+      },
+      {
+        "name": "Qwen4 Uncensored i1 · Abiray",
+        "best": "91.3 ألف تنزيل خلال 30 يومًا. تكميم imatrix من IQ3_M إلى Q6_K مع عارض رؤية.",
+        "q": "qwen4 35b a3b uncensored abliterated i1 gguf llm local free text abiray 91.3k imatrix"
+      },
+      {
+        "name": "Qwen4 Uncensored · kitaniai",
+        "best": "71.5 ألف تنزيل خلال 30 يومًا. Q4_K_M نصي فقط بحجم 36.1 غب تقريبًا.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text kitaniai 71.5k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Uncensored · dealignai",
+        "best": "67.3 ألف تنزيل خلال 30 يومًا. رؤية وفيديو وMTP وسياق طويل بترخيص مجتمعي.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text dealignai 67.3k vision video mtp"
+      },
+      {
+        "name": "Qwen4 Uncensored · MouseWurX",
+        "best": "46.8 ألف تنزيل خلال 30 يومًا. ملفات GGUF من Q3 إلى BF16 والمستودع نصي فقط.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text mousewurx 46.8k q3 bf16"
       }
     ]
   },

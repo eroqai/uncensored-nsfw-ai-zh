@@ -2,8 +2,8 @@
   "lang": "zh",
   "dir": "ltr",
   "meta": {
-    "title": "无审查 NSFW AI 导航：54 款成人图像与视频工具（18+）",
-    "description": "仅限成年人（18+）。收录 54 款支持 NSFW 创作的无审查 AI 图像与视频模型、模型社区、在线生成器及本地客户端，已清晰标注免费额度。"
+    "title": "无审查 NSFW AI 导航：64 款成人 AI 工具（18+）",
+    "description": "仅限成年人（18+）。收录 64 款支持 NSFW 创作的无审查 AI 图像、视频与大语言模型，以及模型社区、在线生成器和本地客户端。"
   },
   "gate": {
     "heading": "本网站包含成人内容，你是否已满 18 周岁？",
@@ -56,17 +56,17 @@
     "h1Highlight": "无审查",
     "h1Mid": " AI ",
     "h1Muted": "成人图像与视频工具",
-    "lede": "收录 54 款允许成年人创作 NSFW 作品的模型、模型社区、在线生成器与本地客户端。逐一说明特点及是否免费。",
-    "btnAll": "查看全部 54 款",
+    "lede": "收录 64 款允许成年人创作 NSFW 作品的模型、模型社区、在线生成器与本地客户端，新增 10 款 Qwen4 无审查 GGUF 模型。",
+    "btnAll": "查看全部 64 款",
     "btnFree": "只看免费工具",
-    "note": "链接核验日期：2026 年 11 月 25 日"
+    "note": "链接与下载量核验日期：2026 年 12 月 6 日"
   },
   "built": {
     "label": "无缝兼容大家日常使用的主流生态与工具"
   },
   "band": {
-    "b1": "54 款工具。",
-    "span": "36 款免费。",
+    "b1": "64 款工具。",
+    "span": "46 款免费。",
     "b2": "26 款支持视频。",
     "cta": "查看完整清单",
     "stats": [
@@ -552,8 +552,8 @@
   },
   "list": {
     "title": "完整清单",
-    "desc": "所有链接均于 2026 年 11 月 25 日实测可打开。本地模型永久免费；在线站点规则可能随时变动，请留意各站服务条款。",
-    "searchPlaceholder": "搜索 54 款工具（支持中英文）",
+    "desc": "所有链接均于 2026 年 12 月 6 日实测可打开。本地模型永久免费；Qwen4 下载量为近 30 天统计，可能随时变化。",
+    "searchPlaceholder": "搜索 64 款工具（支持中英文）",
     "searchAria": "搜索工具",
     "filterAria": "分类筛选",
     "filters": {
@@ -853,6 +853,56 @@
         "name": "GLM 5.3 Uncensored",
         "best": "去除拒答限制的 146B GLM 5.3 模型。适用于 ExLlamaV3 的 EXL3 3.0bpw 量化版，约需 64 GB 显存。",
         "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 无审查 llm 大语言模型 文本 本地 免费 146b 去拒绝 64gb 显存"
+      },
+      {
+        "name": "Qwen4 Uncensored · OpenUncensored",
+        "best": "近 30 天下载量 131 万。官方式 GGUF 配方，Q4_K_M 为 36 GB，支持视觉与 MTP。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text openuncensored 1.31m vision mtp"
+      },
+      {
+        "name": "Qwen4 Heretic · synthetic0x",
+        "best": "近 30 天下载量 65.3 万。提供丰富量化梯度与可选 V2 LoRA。",
+        "q": "qwen4 35b a3b heretic gguf llm local free text synthetic0x 653k v2 lora"
+      },
+      {
+        "name": "Qwen4 Uncensored · AtomicChat",
+        "best": "近 30 天下载量 47.3 万。覆盖 IQ2 至 Q8；16 GB 显卡可尝试 IQ2 与 CPU + GPU 混合推理。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text atomicchat 473k iq2 q8 hybrid"
+      },
+      {
+        "name": "Qwen4 Abliterated · orcarouter",
+        "best": "近 30 天下载量约 19 万。Mix-33G 可在 24 GB 显卡运行，下载前需同意访问条件。",
+        "q": "qwen4 35b a3b abliterated gguf llm local free text orcarouter 190k mix-33g 24gb"
+      },
+      {
+        "name": "Qwen4 Uncensored · bartowski",
+        "best": "近 30 天下载量 17.6 万。量化档位齐全，Q4_K_M 为通用推荐版本。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text bartowski 176k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Abliterated UD · SC117",
+        "best": "近 30 天下载量 17.4 万。基于 Unsloth Dynamic，UD-IQ2_XS 面向 16 GB 显卡。",
+        "q": "qwen4 35b a3b abliterated ud gguf llm local free text sc117 174k unsloth iq2"
+      },
+      {
+        "name": "Qwen4 Uncensored i1 · Abiray",
+        "best": "近 30 天下载量 9.13 万。Imatrix 量化覆盖 IQ3_M 至 Q6_K，并附视觉投影文件。",
+        "q": "qwen4 35b a3b uncensored abliterated i1 gguf llm local free text abiray 91.3k imatrix"
+      },
+      {
+        "name": "Qwen4 Uncensored · kitaniai",
+        "best": "近 30 天下载量 7.15 万。专注文本生成的 Q4_K_M 构建，约 36.1 GB。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text kitaniai 71.5k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Uncensored · dealignai",
+        "best": "近 30 天下载量 6.73 万。支持视觉、视频、MTP 与长上下文，采用社区许可。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text dealignai 67.3k vision video mtp"
+      },
+      {
+        "name": "Qwen4 Uncensored · MouseWurX",
+        "best": "近 30 天下载量 4.68 万。提供 Q3 至 BF16 多档 GGUF，当前仓库为纯文本版本。",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text mousewurx 46.8k q3 bf16"
       }
     ]
   },

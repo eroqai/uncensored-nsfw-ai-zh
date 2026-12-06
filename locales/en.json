@@ -2,8 +2,8 @@
   "lang": "en",
   "dir": "ltr",
   "meta": {
-    "title": "Uncensored NSFW AI: 54 image and video tools (18+)",
-    "description": "Adults only. 54 uncensored AI image and video models, hubs, web generators and local apps that allow NSFW. Free tiers marked."
+    "title": "Uncensored NSFW AI: 64 adult AI tools (18+)",
+    "description": "Adults only. 64 uncensored AI image, video and language models, hubs, web generators and local apps."
   },
   "gate": {
     "heading": "This site contains adult content. Are you 18 or older?",
@@ -56,17 +56,17 @@
     "h1Highlight": "Uncensored",
     "h1Mid": " AI ",
     "h1Muted": "for adult images and video",
-    "lede": "54 models, hubs, web generators and local apps that let adults make NSFW art. What each one does, and if it is free.",
-    "btnAll": "See all 54",
+    "lede": "64 models, hubs, web generators and local apps for adult NSFW creation, now including 10 uncensored Qwen4 GGUF releases.",
+    "btnAll": "See all 64",
     "btnFree": "Only free ones",
-    "note": "Checked Nov 25, 2026"
+    "note": "Links and download counts checked Dec 6, 2026"
   },
   "built": {
     "label": "Works with the tools people already use"
   },
   "band": {
-    "b1": "54 tools.",
-    "span": "36 free.",
+    "b1": "64 tools.",
+    "span": "46 free.",
     "b2": "26 make video.",
     "cta": "See the list",
     "stats": [
@@ -552,8 +552,8 @@
   },
   "list": {
     "title": "The list",
-    "desc": "Every link opened on Nov 25, 2026. Local models are free forever. Online sites change rules, so check their terms.",
-    "searchPlaceholder": "Search 54 tools",
+    "desc": "Every link opened on Dec 6, 2026. Local models are free; Qwen4 figures are rolling 30-day downloads and may change.",
+    "searchPlaceholder": "Search 64 tools",
     "searchAria": "Search tools",
     "filterAria": "Filter",
     "filters": {
@@ -853,6 +853,56 @@
         "name": "GLM 5.3 Uncensored",
         "best": "146B GLM 5.3 with refusals removed. EXL3 3.0bpw quant for ExLlamaV3, needs about 64 GB VRAM.",
         "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free"
+      },
+      {
+        "name": "Qwen4 Uncensored · OpenUncensored",
+        "best": "1.31M downloads in the last 30 days. Official-style GGUF; Q4_K_M is 36 GB, with vision and MTP support.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text openuncensored 1.31m vision mtp"
+      },
+      {
+        "name": "Qwen4 Heretic · synthetic0x",
+        "best": "653K downloads in the last 30 days. Many quant levels and an optional V2 LoRA.",
+        "q": "qwen4 35b a3b heretic gguf llm local free text synthetic0x 653k v2 lora"
+      },
+      {
+        "name": "Qwen4 Uncensored · AtomicChat",
+        "best": "473K downloads in the last 30 days. IQ2 through Q8; 16 GB GPUs can try IQ2 with CPU + GPU hybrid inference.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text atomicchat 473k iq2 q8 hybrid"
+      },
+      {
+        "name": "Qwen4 Abliterated · orcarouter",
+        "best": "About 190K downloads in the last 30 days. Mix-33G fits 24 GB VRAM; file access is gated.",
+        "q": "qwen4 35b a3b abliterated gguf llm local free text orcarouter 190k mix-33g 24gb"
+      },
+      {
+        "name": "Qwen4 Uncensored · bartowski",
+        "best": "176K downloads in the last 30 days. Full quant ladder; Q4_K_M is the general default.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text bartowski 176k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Abliterated UD · SC117",
+        "best": "174K downloads in the last 30 days. Unsloth Dynamic quants; UD-IQ2_XS targets 16 GB VRAM.",
+        "q": "qwen4 35b a3b abliterated ud gguf llm local free text sc117 174k unsloth iq2"
+      },
+      {
+        "name": "Qwen4 Uncensored i1 · Abiray",
+        "best": "91.3K downloads in the last 30 days. Imatrix quants from IQ3_M to Q6_K, with a vision projector.",
+        "q": "qwen4 35b a3b uncensored abliterated i1 gguf llm local free text abiray 91.3k imatrix"
+      },
+      {
+        "name": "Qwen4 Uncensored · kitaniai",
+        "best": "71.5K downloads in the last 30 days. Text-only Q4_K_M build, about 36.1 GB.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text kitaniai 71.5k q4_k_m"
+      },
+      {
+        "name": "Qwen4 Uncensored · dealignai",
+        "best": "67.3K downloads in the last 30 days. Vision, video, MTP and long context; community license.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text dealignai 67.3k vision video mtp"
+      },
+      {
+        "name": "Qwen4 Uncensored · MouseWurX",
+        "best": "46.8K downloads in the last 30 days. Q3 through BF16 GGUFs; text-only repository.",
+        "q": "qwen4 35b a3b uncensored gguf llm local free text mousewurx 46.8k q3 bf16"
       }
     ]
   },

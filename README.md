@@ -3,10 +3,10 @@
 [![LINUX DO](https://img.shields.io/badge/LINUX_DO-社区认可-111111?style=flat-square)](https://linux.do/)
 [![GitHub Pages](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=flat-square)](https://paipiange.github.io/uncensored-nsfw-ai-zh/)
 [![Languages](https://img.shields.io/badge/Languages-8_Languages_%2B_RTL-0969da?style=flat-square)](#多语言直达)
-[![Tools](https://img.shields.io/badge/Tools-54_Tools_%2F_8_Guides-6f42c1?style=flat-square)](#8-款精选开源模型显存速查)
+[![Tools](https://img.shields.io/badge/Tools-64_Tools_%2F_8_Guides-6f42c1?style=flat-square)](#8-款精选开源模型显存速查)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=flat-square)](./LICENSE)
 
-> **18+ 提示与底线说明**：本项目面向成年开发者与 AI 创作者，收录 **54 款**无审查 AI 图像、视频与大语言模型工具，以及 **8 款**主流开源模型的本地部署参数与示例教程。**不收录**任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。
+> **18+ 提示与底线说明**：本项目面向成年开发者与 AI 创作者，收录 **64 款**无审查 AI 图像、视频与大语言模型工具，以及 **8 款**主流开源模型的本地部署参数与示例教程。**不收录**任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。
 
 - **在线体验（GitHub Pages）**：https://paipiange.github.io/uncensored-nsfw-ai-zh/
 - **开源仓库**：https://github.com/paipiange/uncensored-nsfw-ai-zh（**全部代码、语言包与静态资源 100% 完整开源，无任何未开源后端或付费限制**）
@@ -29,7 +29,8 @@
 
 ## 核心数据一览
 
-- **54 款工具全收录**：`32` 款可在本地 PC 离线运行 · `36` 款完全免费 · `26` 款支持视频生成
+- **64 款工具全收录**：`42` 款可在本地 PC 离线运行 · `46` 款完全免费 · `26` 款支持视频生成
+- **10 款 Qwen4-35B-A3B 无审查 GGUF**：覆盖 Uncensored、Heretic、Abliterated 与 UD 版本，附带近 30 天下载量和硬件提示
 - **8 款主流模型保姆级教程**：覆盖 SDXL、Pony、Illustrious、Chroma、Wan 2.2，附显存门槛、采样器/CFG 参数和一键复制 Prompt
 - **12 张快速上手卡片**：8 款免安装在线平台 3 步指引 + 4 款本地一键/进阶方案
 
@@ -55,6 +56,29 @@
 | 06 | **CyberRealistic CyberIllustrious** | 图像 · 写实 Illustrious | 8 GB | Forge Neo / ComfyUI | Illustrious 标签控制 + 相机实拍质感 |
 | 07 | **UnCanny Chroma** | 图像 · 写实 Chroma | 8 GB (GGUF) / 12 GB (fp8) / 24 GB | ComfyUI | 无审查 Chroma1 HD 微调，自然语言直出 |
 | 08 | **Smooth Mix Wan 2.2** | 视频 · Wan 2.2 | 8–12 GB (GGUF) / 16 GB+ (fp16) | ComfyUI | 内置 Lightx2v 加速 LoRA，4–6 步出视频 |
+
+---
+
+## Qwen4-35B-A3B 无审查 GGUF 合集
+
+按 Hugging Face 近 30 天下载量排序（统计于 2026 年 12 月 6 日）：
+
+| # | 发布者 / 版本 | 近 30 天下载量 | 量化与运行提示 |
+| :---: | :--- | :---: | :--- |
+| 01 | [OpenUncensored](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) | 131 万 | 官方式 GGUF 配方；Q4_K_M 36 GB，支持视觉与 MTP |
+| 02 | [synthetic0x Heretic](https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF) | 65.3 万 | 量化档位丰富，可选 V2 DenseOnly LoRA |
+| 03 | [AtomicChat](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | 47.3 万 | IQ2 至 Q8；IQ2 可配合 SSD 懒加载与 CPU/GPU 混合推理 |
+| 04 | [orcarouter Abliterated](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) | 约 19 万 | Mix-33G 可在 24 GB 显卡运行；下载前需同意访问条件 |
+| 05 | [bartowski](https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF) | 17.6 万 | 完整量化梯度；Q4_K_M 为通用推荐版本 |
+| 06 | [SC117 Abliterated UD](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | 17.4 万 | Unsloth Dynamic 多档量化；UD-IQ2_XS 面向 16 GB 显卡 |
+| 07 | [Abiray i1](https://huggingface.co/Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF) | 9.13 万 | Imatrix 量化，覆盖 IQ3_M 至 Q6_K，附视觉投影文件 |
+| 08 | [kitaniai](https://huggingface.co/kitaniai/Qwen4-35B-A3B-Uncensored-GGUF) | 7.15 万 | 纯文本 Q4_K_M 构建，约 36.1 GB |
+| 09 | [dealignai](https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF) | 6.73 万 | 支持视觉、视频、MTP 与长上下文；注意社区许可证限制 |
+| 10 | [MouseWurX](https://huggingface.co/MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF) | 4.68 万 | Q3 至 BF16 多档 GGUF，仓库版本为纯文本 |
+
+16 GB 显卡建议优先查看 IQ2 / UD-IQ2 版本并采用 CPU + GPU 混合推理；24 GB、32 GB 显卡可尝试更高精度量化。实际需求还取决于系统内存、上下文长度和是否启用视觉/MTP。
+
+实时搜索：[Hugging Face Qwen4 Uncensored 排行](https://huggingface.co/models?search=Qwen4%20Uncensored&sort=downloads)。部分仓库是同一底模的不同编辑或量化版本，下载量不等同于效果排名。
 
 ---
 
