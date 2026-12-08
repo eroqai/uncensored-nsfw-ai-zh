@@ -2,8 +2,8 @@
   "lang": "es",
   "dir": "ltr",
   "meta": {
-    "title": "IA NSFW sin censura: 64 herramientas para adultos (18+)",
-    "description": "Solo adultos. 64 modelos de imagen, vídeo y lenguaje, hubs, generadores web y apps locales sin censura."
+    "title": "IA NSFW sin censura: 65 herramientas para adultos (18+)",
+    "description": "Solo adultos. 65 modelos de imagen, vídeo y lenguaje, hubs, generadores web y apps locales sin censura."
   },
   "gate": {
     "heading": "Este sitio contiene contenido para adultos. ¿Tienes 18 años o más?",
@@ -56,8 +56,8 @@
     "h1Highlight": "Sin censura",
     "h1Mid": " IA ",
     "h1Muted": "para imágenes y vídeos adultos",
-    "lede": "64 modelos, hubs, generadores web y apps locales para creación NSFW adulta, ahora con 10 versiones GGUF de Qwen4 sin censura.",
-    "btnAll": "Ver las 64",
+    "lede": "65 modelos, hubs, generadores web y apps locales para creación NSFW adulta, ahora con 10 versiones GGUF de Qwen4 sin censura.",
+    "btnAll": "Ver las 65",
     "btnFree": "Solo las gratuitas",
     "note": "Enlaces y descargas comprobados el 6 dic 2026"
   },
@@ -65,9 +65,9 @@
     "label": "Compatible con las herramientas que la comunidad ya usa"
   },
   "band": {
-    "b1": "64 herramientas.",
+    "b1": "65 herramientas.",
     "span": "46 gratis.",
-    "b2": "26 generan vídeo.",
+    "b2": "27 generan vídeo.",
     "cta": "Ver la lista",
     "stats": [
       "Herramientas en la lista",
@@ -553,7 +553,7 @@
   "list": {
     "title": "La lista completa",
     "desc": "Todos los enlaces se comprobaron el 6 dic 2026. Las descargas de Qwen4 corresponden a los últimos 30 días y pueden variar.",
-    "searchPlaceholder": "Buscar en 64 herramientas (ES / EN)",
+    "searchPlaceholder": "Buscar en 65 herramientas (ES / EN)",
     "searchAria": "Buscar herramientas",
     "filterAria": "Filtrar",
     "filters": {
@@ -798,6 +798,11 @@
         "name": "BoredSexy Studio",
         "best": "Estudio privado de imagen y vídeo adulto con créditos gratis al registrarte.",
         "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium generador web en línea imagen vídeo video"
+      },
+      {
+        "name": "eroq",
+        "best": "Estudio privado y sin censura de imagen, vídeo, voz y música. Créditos gratis; desactiva el filtro de contenido en Ajustes.",
+        "q": "eroq private, uncensored studio for images, video, voice and music. free credits, content filter off in settings. web generator image + video freemium generador web en línea imagen vídeo video"
       },
       {
         "name": "ComfyUI",

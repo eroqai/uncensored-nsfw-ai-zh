@@ -2,8 +2,8 @@
   "lang": "zh",
   "dir": "ltr",
   "meta": {
-    "title": "无审查 NSFW AI 导航：64 款成人 AI 工具（18+）",
-    "description": "仅限成年人（18+）。收录 64 款支持 NSFW 创作的无审查 AI 图像、视频与大语言模型，以及模型社区、在线生成器和本地客户端。"
+    "title": "无审查 NSFW AI 导航：65 款成人 AI 工具（18+）",
+    "description": "仅限成年人（18+）。收录 65 款支持 NSFW 创作的无审查 AI 图像、视频与大语言模型，以及模型社区、在线生成器和本地客户端。"
   },
   "gate": {
     "heading": "本网站包含成人内容，你是否已满 18 周岁？",
@@ -56,8 +56,8 @@
     "h1Highlight": "无审查",
     "h1Mid": " AI ",
     "h1Muted": "成人图像与视频工具",
-    "lede": "收录 64 款允许成年人创作 NSFW 作品的模型、模型社区、在线生成器与本地客户端，新增 10 款 Qwen4 无审查 GGUF 模型。",
-    "btnAll": "查看全部 64 款",
+    "lede": "收录 65 款允许成年人创作 NSFW 作品的模型、模型社区、在线生成器与本地客户端，新增 10 款 Qwen4 无审查 GGUF 模型。",
+    "btnAll": "查看全部 65 款",
     "btnFree": "只看免费工具",
     "note": "链接与下载量核验日期：2026 年 12 月 6 日"
   },
@@ -65,9 +65,9 @@
     "label": "无缝兼容大家日常使用的主流生态与工具"
   },
   "band": {
-    "b1": "64 款工具。",
+    "b1": "65 款工具。",
     "span": "46 款免费。",
-    "b2": "26 款支持视频。",
+    "b2": "27 款支持视频。",
     "cta": "查看完整清单",
     "stats": [
       "收录工具总数",
@@ -553,7 +553,7 @@
   "list": {
     "title": "完整清单",
     "desc": "所有链接均于 2026 年 12 月 6 日实测可打开。本地模型永久免费；Qwen4 下载量为近 30 天统计，可能随时变化。",
-    "searchPlaceholder": "搜索 64 款工具（支持中英文）",
+    "searchPlaceholder": "搜索 65 款工具（支持中英文）",
     "searchAria": "搜索工具",
     "filterAria": "分类筛选",
     "filters": {
@@ -798,6 +798,11 @@
         "name": "BoredSexy Studio",
         "best": "主打私密创作的成人图像与视频工作室，注册即赠免费积分。",
         "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium 在线生成 图像 视频 免费增值 私密成人工作室 注册送免费积分"
+      },
+      {
+        "name": "eroq",
+        "best": "私密、无审查的图像、视频、语音与音乐工作室，自研引擎；注册送积分，在设置中关闭内容过滤即可。",
+        "q": "eroq private, uncensored studio for images, video, voice and music. free credits, content filter off in settings. web generator image + video freemium 在线生成 图像 视频 免费增值 私密 无审查 自研引擎 注册送积分 无需绑卡"
       },
       {
         "name": "ComfyUI",

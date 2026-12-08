@@ -2,8 +2,8 @@
   "lang": "ja",
   "dir": "ltr",
   "meta": {
-    "title": "無検閲 NSFW AI：成人向け AI ツール 64 選（18+）",
-    "description": "成人限定。無検閲の画像・動画・言語モデル、ハブ、Web生成、ローカルアプリを64件掲載。"
+    "title": "無検閲 NSFW AI：成人向け AI ツール 65 選（18+）",
+    "description": "成人限定。無検閲の画像・動画・言語モデル、ハブ、Web生成、ローカルアプリを65件掲載。"
   },
   "gate": {
     "heading": "このサイトには成人向けコンテンツが含まれます。18歳以上ですか？",
@@ -56,8 +56,8 @@
     "h1Highlight": "無検閲",
     "h1Mid": " AI ",
     "h1Muted": "成人向け画像・動画ツール",
-    "lede": "成人向け NSFW 制作に使えるモデル、ハブ、Web生成、ローカルアプリを64件掲載。無検閲 Qwen4 GGUF 10種を追加しました。",
-    "btnAll": "64件をすべて見る",
+    "lede": "成人向け NSFW 制作に使えるモデル、ハブ、Web生成、ローカルアプリを65件掲載。無検閲 Qwen4 GGUF 10種を追加しました。",
+    "btnAll": "65件をすべて見る",
     "btnFree": "無料のみ表示",
     "note": "リンク・DL数確認：2026年12月6日"
   },
@@ -65,9 +65,9 @@
     "label": "定番エコシステム・各種ツールに対応"
   },
   "band": {
-    "b1": "64 ツール。",
+    "b1": "65 ツール。",
     "span": "46 が無料。",
-    "b2": "26 種が動画対応。",
+    "b2": "27 種が動画対応。",
     "cta": "一覧を見る",
     "stats": [
       "掲載ツール総数",
@@ -553,7 +553,7 @@
   "list": {
     "title": "ツール一覧",
     "desc": "全リンクは2026年12月6日に確認済み。Qwen4の数値は直近30日間のダウンロード数で、随時変動します。",
-    "searchPlaceholder": "64 ツールを検索（日本語・英語対応）",
+    "searchPlaceholder": "65 ツールを検索（日本語・英語対応）",
     "searchAria": "ツールを検索",
     "filterAria": "カテゴリ絞り込み",
     "filters": {
@@ -798,6 +798,11 @@
         "name": "BoredSexy Studio",
         "best": "プライベート重視の成人向け画像・動画スタジオ。登録時に無料クレジット付与。",
         "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "eroq",
+        "best": "画像・動画・音声・音楽をまとめた、プライベートで無検閲のスタジオ。無料クレジット付き、設定でコンテンツフィルターをオフに。",
+        "q": "eroq private, uncensored studio for images, video, voice and music. free credits, content filter off in settings. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム プライバシー"
       },
       {
         "name": "ComfyUI",

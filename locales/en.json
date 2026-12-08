@@ -2,8 +2,8 @@
   "lang": "en",
   "dir": "ltr",
   "meta": {
-    "title": "Uncensored NSFW AI: 64 adult AI tools (18+)",
-    "description": "Adults only. 64 uncensored AI image, video and language models, hubs, web generators and local apps."
+    "title": "Uncensored NSFW AI: 65 adult AI tools (18+)",
+    "description": "Adults only. 65 uncensored AI image, video and language models, hubs, web generators and local apps."
   },
   "gate": {
     "heading": "This site contains adult content. Are you 18 or older?",
@@ -56,8 +56,8 @@
     "h1Highlight": "Uncensored",
     "h1Mid": " AI ",
     "h1Muted": "for adult images and video",
-    "lede": "64 models, hubs, web generators and local apps for adult NSFW creation, now including 10 uncensored Qwen4 GGUF releases.",
-    "btnAll": "See all 64",
+    "lede": "65 models, hubs, web generators and local apps for adult NSFW creation, now including 10 uncensored Qwen4 GGUF releases.",
+    "btnAll": "See all 65",
     "btnFree": "Only free ones",
     "note": "Links and download counts checked Dec 6, 2026"
   },
@@ -65,9 +65,9 @@
     "label": "Works with the tools people already use"
   },
   "band": {
-    "b1": "64 tools.",
+    "b1": "65 tools.",
     "span": "46 free.",
-    "b2": "26 make video.",
+    "b2": "27 make video.",
     "cta": "See the list",
     "stats": [
       "Tools in the list",
@@ -553,7 +553,7 @@
   "list": {
     "title": "The list",
     "desc": "Every link opened on Dec 6, 2026. Local models are free; Qwen4 figures are rolling 30-day downloads and may change.",
-    "searchPlaceholder": "Search 64 tools",
+    "searchPlaceholder": "Search 65 tools",
     "searchAria": "Search tools",
     "filterAria": "Filter",
     "filters": {
@@ -798,6 +798,11 @@
         "name": "BoredSexy Studio",
         "best": "Private adult image and video studio. Free credits when you sign up.",
         "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium"
+      },
+      {
+        "name": "eroq",
+        "best": "Private, uncensored studio for images, video, voice and music. Free credits; turn off the content filter in Settings.",
+        "q": "eroq private, uncensored studio for images, video, voice and music. free credits, content filter off in settings. web generator image + video freemium"
       },
       {
         "name": "ComfyUI",

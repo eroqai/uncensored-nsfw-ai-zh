@@ -2,8 +2,8 @@
   "lang": "vi",
   "dir": "ltr",
   "meta": {
-    "title": "AI NSFW không kiểm duyệt: 64 công cụ người lớn (18+)",
-    "description": "Chỉ dành cho người lớn. 64 mô hình ảnh, video, ngôn ngữ, kho mô hình, web tạo nội dung và app cài máy."
+    "title": "AI NSFW không kiểm duyệt: 65 công cụ người lớn (18+)",
+    "description": "Chỉ dành cho người lớn. 65 mô hình ảnh, video, ngôn ngữ, kho mô hình, web tạo nội dung và app cài máy."
   },
   "gate": {
     "heading": "Trang này chứa nội dung người lớn. Bạn đã đủ 18 tuổi chưa?",
@@ -56,8 +56,8 @@
     "h1Highlight": "Không kiểm duyệt",
     "h1Mid": " AI ",
     "h1Muted": "cho ảnh & video người lớn",
-    "lede": "64 mô hình, kho, web tạo nội dung và app cài máy cho sáng tạo NSFW người lớn, nay có thêm 10 bản Qwen4 GGUF mở.",
-    "btnAll": "Xem đủ 64 mục",
+    "lede": "65 mô hình, kho, web tạo nội dung và app cài máy cho sáng tạo NSFW người lớn, nay có thêm 10 bản Qwen4 GGUF mở.",
+    "btnAll": "Xem đủ 65 mục",
     "btnFree": "Chỉ xem bản miễn phí",
     "note": "Kiểm tra liên kết và lượt tải: 06/12/2026"
   },
@@ -65,9 +65,9 @@
     "label": "Tương thích với các hệ sinh thái phổ biến nhất"
   },
   "band": {
-    "b1": "64 công cụ.",
+    "b1": "65 công cụ.",
     "span": "46 miễn phí.",
-    "b2": "26 tạo được video.",
+    "b2": "27 tạo được video.",
     "cta": "Xem danh sách",
     "stats": [
       "Tổng số công cụ",
@@ -553,7 +553,7 @@
   "list": {
     "title": "Danh sách đầy đủ",
     "desc": "Mọi liên kết được kiểm tra ngày 06/12/2026. Số liệu Qwen4 là lượt tải 30 ngày gần nhất và có thể thay đổi.",
-    "searchPlaceholder": "Tìm trong 64 công cụ (Tiếng Việt / English)",
+    "searchPlaceholder": "Tìm trong 65 công cụ (Tiếng Việt / English)",
     "searchAria": "Tìm kiếm công cụ",
     "filterAria": "Bộ lọc",
     "filters": {
@@ -798,6 +798,11 @@
         "name": "BoredSexy Studio",
         "best": "Studio ảnh và video người lớn riêng tư. Tặng điểm miễn phí khi đăng ký.",
         "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium tạo trên web trực tuyến ảnh video"
+      },
+      {
+        "name": "eroq",
+        "best": "Studio riêng tư, không kiểm duyệt cho ảnh, video, giọng nói và nhạc. Tặng credit miễn phí; tắt bộ lọc nội dung trong Cài đặt.",
+        "q": "eroq private, uncensored studio for images, video, voice and music. free credits, content filter off in settings. web generator image + video freemium tạo trên web trực tuyến ảnh video"
       },
       {
         "name": "ComfyUI",

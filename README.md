@@ -3,10 +3,10 @@
 [![LINUX DO](https://img.shields.io/badge/LINUX_DO-社区认可-111111?style=flat-square)](https://linux.do/)
 [![GitHub Pages](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=flat-square)](https://paipiange.github.io/uncensored-nsfw-ai-zh/)
 [![Languages](https://img.shields.io/badge/Languages-8_Languages_%2B_RTL-0969da?style=flat-square)](#多语言直达)
-[![Tools](https://img.shields.io/badge/Tools-64_Tools_%2F_8_Guides-6f42c1?style=flat-square)](#8-款精选开源模型显存速查)
+[![Tools](https://img.shields.io/badge/Tools-65_Tools_%2F_8_Guides-6f42c1?style=flat-square)](#8-款精选开源模型显存速查)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=flat-square)](./LICENSE)
 
-> **18+ 提示与底线说明**：本项目面向成年开发者与 AI 创作者，收录 **64 款**无审查 AI 图像、视频与大语言模型工具，以及 **8 款**主流开源模型的本地部署参数与示例教程。**不收录**任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。
+> **18+ 提示与底线说明**：本项目面向成年开发者与 AI 创作者，收录 **65 款**无审查 AI 图像、视频与大语言模型工具，以及 **8 款**主流开源模型的本地部署参数与示例教程。**不收录**任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。
 
 - **在线体验（GitHub Pages）**：https://paipiange.github.io/uncensored-nsfw-ai-zh/
 - **开源仓库**：https://github.com/paipiange/uncensored-nsfw-ai-zh（**全部代码、语言包与静态资源 100% 完整开源，无任何未开源后端或付费限制**）
@@ -21,7 +21,7 @@
 | :--- | :--- | :--- |
 | **多语言支持** | 仅英文单页 | **8 国语言实时无缝切换**（中/英/西/日/韩/法/越/阿），含**阿拉伯语完整 RTL 布局** |
 | **搜索检索** | 仅英文关键词 | **本土语言 + 英文双语混合检索**（切到任意语言都能用本地词或英文原名搜） |
-| **静态资源** | 仅在线站点 | **60 个媒体文件全量离线镜像**（56 WebP + 1 PNG + 3 MP4，总计仅 `2.29 MB`） |
+| **静态资源** | 仅在线站点 | **61 个媒体文件全量离线镜像**（57 WebP + 1 PNG + 3 MP4，总计仅 `2.31 MB`） |
 | **开源与自部署** | 无公开仓库 | **零依赖纯静态完整开源**，无需打包构建，Fork 后 30 秒即可上线 GitHub / Cloudflare Pages |
 | **中文与多语细节** | 无 | 年龄弹窗按语言自动重排年月日/日月年；提示词代码块保留英文原词方便直接复制进 ComfyUI / Forge |
 
@@ -29,7 +29,7 @@
 
 ## 核心数据一览
 
-- **64 款工具全收录**：`42` 款可在本地 PC 离线运行 · `46` 款完全免费 · `26` 款支持视频生成
+- **65 款工具全收录**：`42` 款可在本地 PC 离线运行 · `46` 款完全免费 · `27` 款支持视频生成
 - **10 款 Qwen4-35B-A3B 无审查 GGUF**：覆盖 Uncensored、Heretic、Abliterated 与 UD 版本，附带近 30 天下载量和硬件提示
 - **8 款主流模型保姆级教程**：覆盖 SDXL、Pony、Illustrious、Chroma、Wan 2.2，附显存门槛、采样器/CFG 参数和一键复制 Prompt
 - **12 张快速上手卡片**：8 款免安装在线平台 3 步指引 + 4 款本地一键/进阶方案
@@ -113,7 +113,7 @@ python -m http.server 18080
 ├── index.html          # 单页静态站点（默认简体中文，内联 CSS 与核心逻辑）
 ├── i18n.js             # 八语实时切换、双语搜索与 RTL 引擎
 ├── locales/            # 八语完整翻译包（zh / en / es / ja / ko / fr / vi / ar）
-├── media/              # 60 个本地化静态图像与示例视频（总计 2.29 MB）
+├── media/              # 61 个本地化静态图像与示例视频（总计 2.31 MB）
 ├── .nojekyll           # 禁用 GitHub Pages 的 Jekyll 构建
 ├── LICENSE             # MIT 开源协议
 └── README.md

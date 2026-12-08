@@ -2,8 +2,8 @@
   "lang": "ko",
   "dir": "ltr",
   "meta": {
-    "title": "무검열 NSFW AI: 성인용 AI 도구 64개 (18+)",
-    "description": "성인 전용. 무검열 이미지·비디오·언어 모델, 허브, 웹 생성기와 로컬 앱 64개를 소개합니다."
+    "title": "무검열 NSFW AI: 성인용 AI 도구 65개 (18+)",
+    "description": "성인 전용. 무검열 이미지·비디오·언어 모델, 허브, 웹 생성기와 로컬 앱 65개를 소개합니다."
   },
   "gate": {
     "heading": "이 사이트에는 성인용 콘텐츠가 포함되어 있습니다. 만 18세 이상입니까?",
@@ -56,8 +56,8 @@
     "h1Highlight": "무검열",
     "h1Mid": " AI ",
     "h1Muted": "성인 이미지·비디오 도구",
-    "lede": "성인 NSFW 제작용 모델, 허브, 웹 생성기와 로컬 앱 64개를 소개하며 무검열 Qwen4 GGUF 10종을 새로 추가했습니다.",
-    "btnAll": "64개 모두 보기",
+    "lede": "성인 NSFW 제작용 모델, 허브, 웹 생성기와 로컬 앱 65개를 소개하며 무검열 Qwen4 GGUF 10종을 새로 추가했습니다.",
+    "btnAll": "65개 모두 보기",
     "btnFree": "무료 도구만 보기",
     "note": "링크·다운로드 수 확인: 2026년 12월 6일"
   },
@@ -65,9 +65,9 @@
     "label": "이미 널리 쓰이는 핵심 생태계와 완벽 호환"
   },
   "band": {
-    "b1": "도구 64개.",
+    "b1": "도구 65개.",
     "span": "46개 무료.",
-    "b2": "26개 비디오 지원.",
+    "b2": "27개 비디오 지원.",
     "cta": "목록 보기",
     "stats": [
       "등록된 전체 도구",
@@ -553,7 +553,7 @@
   "list": {
     "title": "전체 목록",
     "desc": "모든 링크는 2026년 12월 6일 확인했습니다. Qwen4 수치는 최근 30일 다운로드이며 변동될 수 있습니다.",
-    "searchPlaceholder": "64개 도구 검색 (한국어 / English)",
+    "searchPlaceholder": "65개 도구 검색 (한국어 / English)",
     "searchAria": "도구 검색",
     "filterAria": "필터",
     "filters": {
@@ -798,6 +798,11 @@
         "name": "BoredSexy Studio",
         "best": "프라이빗 성인 이미지·비디오 스튜디오. 회원가입 시 무료 크레딧 지급.",
         "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"
+      },
+      {
+        "name": "eroq",
+        "best": "이미지·비디오·음성·음악을 만드는 프라이빗 무검열 스튜디오. 무료 크레딧 제공, 설정에서 콘텐츠 필터만 끄면 됩니다.",
+        "q": "eroq private, uncensored studio for images, video, voice and music. free credits, content filter off in settings. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"
       },
       {
         "name": "ComfyUI",
